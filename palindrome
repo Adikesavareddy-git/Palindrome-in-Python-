@@ -1,0 +1,8 @@
+def is palindrome(s):
+       return s=s[::-1]
+s = "radar"
+ans = is palindrome(s)
+if ans:
+      print("This is Palindrome")
+else:
+print("This is not Palindrome")
